@@ -5,5 +5,5 @@
     
 ![2](https://user-images.githubusercontent.com/112928767/189521152-ae265959-f302-4859-88c3-c1cb4ad2a65b.jpg)   
 
-3. Join data   
-   
+3. QGIS   
+ * Load data   
