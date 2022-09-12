@@ -5,5 +5,16 @@
     
 ![2](https://user-images.githubusercontent.com/112928767/189521152-ae265959-f302-4859-88c3-c1cb4ad2a65b.jpg)   
 
-3. QGIS   
- * Load data   
+3. Load data    
+
+![4](https://user-images.githubusercontent.com/112928767/189613725-cad03117-8656-4121-a771-bfa31a03c6b7.jpg)   
+
+4. join data   
+
+![6](https://user-images.githubusercontent.com/112928767/189614022-c08c7e2d-5ca6-4158-839a-79b6011a9633.jpg)   
+
+5. result   
+
+![7](https://user-images.githubusercontent.com/112928767/189614294-a58bc34a-ad0f-46f5-8a79-83a0875e430f.jpg)
+
+
