@@ -2,6 +2,8 @@
  
  ![1](https://user-images.githubusercontent.com/112928767/189614585-4ff721ef-3ab2-4eaa-af64-34404ceb57a8.jpg)
 
+2. Data pre-processing
+
 ![2](https://user-images.githubusercontent.com/112928767/189521152-ae265959-f302-4859-88c3-c1cb4ad2a65b.jpg)   
 
 3. Load data    
